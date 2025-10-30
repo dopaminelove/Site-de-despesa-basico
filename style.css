@@ -1,0 +1,242 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.4s ease;
+}
+
+body {
+  background-color: rgba(0, 0, 0, 0.95);
+  color: white;
+}
+
+/* =====================
+   CABEÇALHO
+===================== */
+.cabecalho h1 {
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 50px;
+}
+
+/* =====================
+   RESUMO DE SALDOS
+===================== */
+.resumo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px;
+  min-height: 20vh;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  width: 140px;
+  padding: 20px;
+}
+
+.card h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.card-entradas {
+  color: rgb(104, 212, 72);
+}
+
+.card-saidas {
+  color: rgb(214, 75, 75);
+}
+
+.card-total {
+  color: white;
+}
+
+/* =====================
+   SEÇÃO DE CONTROLE
+===================== */
+.controle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.descricao-box input {
+  background-color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.valores-box {
+  display: flex;
+  gap: 15px;
+  padding: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  font-size: 18px;
+}
+
+.campo input {
+  border-radius: 10px;
+  border: none;
+  padding: 6px;
+  margin: 5px 0;
+  width: 120px;
+  text-align: center;
+}
+
+.campo button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.campo-adicionar button {
+  background-color: rgb(104, 212, 72);
+  color: white;
+}
+
+.campo-adicionar button:hover {
+  transform: scale(1.1);
+}
+
+.campo-remover button {
+  background-color: rgb(214, 75, 75);
+  color: white;
+}
+
+.campo-remover button:hover {
+  transform: scale(1.1);
+}
+
+/* =====================
+   LISTA DE LANÇAMENTOS
+===================== */
+.lancamentos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+.lancamento-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  color: white;
+  background-color: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+  width: 50%;
+  padding: 15px 20px;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 8px 24px;
+}
+
+.lancamento-descricao,
+.lancamento-valor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.lancamento-descricao p,
+.lancamento-valor p {
+  margin-bottom: 5px;
+  opacity: 0.7;
+}
+
+.lancamento-descricao ul,
+.lancamento-valor ul {
+  list-style: none;
+}
+
+.lancamento-descricao li,
+.lancamento-valor li {
+  padding: 5px 0;
+}
+
+.lancamento-excluir {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lancamento-excluir i {
+  border: 2px solid red;
+  border-radius: 10px;
+  padding: 6px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.lancamento-excluir i:hover {
+  transform: scale(1.1);
+  background-color: rgba(255, 0, 0, 0.1);
+}
+
+/* =====================
+   LISTA DE ITENS
+===================== */
+#lista li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+  margin-bottom: 5px;
+  border-radius: 8px;
+  color: white;
+}
+
+#lista li .valor-item {
+  flex: 1;
+  text-align: right;
+  font-weight: 600;
+}
+
+/* =====================
+   RESPONSIVIDADE
+===================== */
+@media only screen and (max-width: 700px) {
+  .card {
+    width: 110px;
+  }
+
+  .lancamento-item {
+    width: 90%;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .valores-box {
+    flex-direction: column;
+    align-items: center;
+  }
+}

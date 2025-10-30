@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Controle de Despesas</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======= CABEÇALHO ======= -->
+  <header class="cabecalho">
+    <h1>Olá, seja bem-vindo à sua despesa 👋</h1>
+  </header>
+
+  <!-- ======= RESUMO (ENTRADAS / SAÍDAS / TOTAL) ======= -->
+  <section class="resumo">
+    <div class="card card-entradas">
+      <h3>Entradas <i class="fa-solid fa-arrow-trend-up"></i></h3>
+      <span id="entradas">R$0</span>
+    </div>
+
+    <div class="card card-saidas">
+      <h3>Saídas <i class="fa-solid fa-arrow-trend-down"></i></h3>
+      <span id="saidas">R$0</span>
+    </div>
+
+    <div class="card card-total">
+      <h3>Total <i class="fa-solid fa-piggy-bank"></i></h3>
+      <span id="total">R$0</span>
+    </div>
+  </section>
+
+  <!-- ======= INSERÇÃO DE DADOS ======= -->
+  <section class="controle">
+    <div class="descricao-box">
+      <input type="text" id="descricao" placeholder="Adicione uma descrição" />
+    </div>
+
+    <div class="valores-box">
+      <div class="campo campo-adicionar">
+        <p>Adicionar Valor</p>
+        <input type="number" id="inputValor" />
+        <button id="btnAdicionar">Adicionar</button>
+      </div>
+
+      <div class="campo campo-remover">
+        <p>Remover Valor</p>
+        <input type="number" id="inputRemove" />
+        <button id="btnRemover" onclick="removerValor()">Remover</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= LISTA DE LANÇAMENTOS ======= -->
+  <section class="lancamentos">
+    <div class="lancamento-item">
+      <div class="lancamento-descricao">
+        <p>Descrição</p>
+        <ul id="lista">
+          <li></li>
+        </ul>
+      </div>
+
+      <div class="lancamento-valor">
+        <p>Valor</p>
+        <ul id="ulvalor">
+          <li id="valordados"></li>
+        </ul>
+      </div>
+
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
